@@ -1,0 +1,31 @@
+============================================================
+  RESULTADOS DA SIMULAÇÃO DE ESCRITA (dados/teste.txt)
+============================================================
+
+=== Abordagem 1: Contração ===
+Abreviaturas no dicionário: 8294
+Total de palavras no teste: 18607
+Palavras substituídas:      6963 (37.42%)
+Caracteres (original):      116882
+Caracteres (abreviado):     94367
+Caracteres poupados:        22515
+Poupança de caracteres:     19.26%
+
+=== Abordagem 2: Truncagem ===
+Abreviaturas no dicionário: 10857
+Total de palavras no teste: 18607
+Palavras substituídas:      8641 (46.44%)
+Caracteres (original):      116882
+Caracteres (abreviado):     88890
+Caracteres poupados:        27992
+Poupança de caracteres:     23.95%
+
+=== Abordagem 3: Híbrida Saliente ===
+Abreviaturas no dicionário: 11852
+Total de palavras no teste: 18607
+Palavras substituídas:      9117 (49.00%)
+Caracteres (original):      116882
+Caracteres (abreviado):     85434
+Caracteres poupados:        31448
+Poupança de caracteres:     26.91%
+
