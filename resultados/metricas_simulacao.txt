@@ -20,7 +20,7 @@ Caracteres (abreviado):     88890
 Caracteres poupados:        27992
 Poupança de caracteres:     23.95%
 
-=== Abordagem 3: Híbrida Saliente ===
+=== Abordagem 3: Método Híbrido ===
 Abreviaturas no dicionário: 11852
 Total de palavras no teste: 18607
 Palavras substituídas:      9117 (49.00%)

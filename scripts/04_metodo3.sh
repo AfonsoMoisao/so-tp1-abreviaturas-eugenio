@@ -57,7 +57,7 @@ END {
         if (tam < 4) continue
         candidatas++
 
-        # Construir esqueleto saliente: 1.ª letra (sem acento) + consoantes restantes
+        # Construir esqueleto híbrido: 1.ª letra (sem acento) + consoantes
         inicial = sem_acento(substr(p, 1, 1))
         resto = substr(p, 2)
         gsub(/[aeiouáàâãéêíóôõú]/, "", resto)
@@ -67,7 +67,7 @@ END {
 
         encontrou = 0
 
-        # Nível 1: prefixo mínimo do esqueleto saliente (>= 2 letras)
+        # Nível 1: prefixo mínimo do esqueleto híbrido (>= 2 letras)
         for (k = 2; k <= tam_esq && k < tam; k++) {
             cand = substr(esq, 1, k)
             if (cand in vocab) {
@@ -85,7 +85,7 @@ END {
             }
         }
 
-        # Nível 2: esqueleto saliente + última letra da palavra (desempate mnemónico)
+        # Nível 2: esqueleto híbrido + última letra (desempate)
         if (!encontrou) {
             for (k = 2; k <= tam_esq && (k + 1) < tam; k++) {
                 cand = substr(esq, 1, k) ultima
@@ -137,11 +137,11 @@ END {
     }
     close(saida)
 
-    printf "=== Abordagem 3: Híbrida Saliente com Proteção Lexical ===\n"
+    printf "=== Abordagem 3: Método Híbrido (Contração + Truncagem) ===\n"
     printf "Palavras únicas no treino:       %d\n", total_unicas
     printf "Candidatas (>= 4 letras):        %d\n", candidatas
     printf "Abreviaturas geradas:            %d\n", geradas
-    printf "  - via esqueleto saliente:      %d\n", via_esqueleto
+    printf "  - via esqueleto híbrido:       %d\n", via_esqueleto
     printf "  - via esqueleto + letra final: %d\n", via_ultima
     printf "  - via prefixo de recurso:      %d\n", via_prefixo
     printf "Sem abreviatura válida:          %d\n", sem_abrev

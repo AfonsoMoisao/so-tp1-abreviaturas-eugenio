@@ -82,7 +82,7 @@ simular() {
     echo ""
     simular "Abordagem 1: Contração" "resultados/abreviaturas_contracao.txt"
     simular "Abordagem 2: Truncagem" "resultados/abreviaturas_truncagem.txt"
-    simular "Abordagem 3: Híbrida Saliente" "resultados/abreviaturas_metodo3.txt"
+    simular "Abordagem 3: Método Híbrido" "resultados/abreviaturas_metodo3.txt"
 } | tee "$SAIDA"
 
 echo "Resumo guardado em: $SAIDA"
